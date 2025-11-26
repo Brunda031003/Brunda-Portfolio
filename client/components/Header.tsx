@@ -16,12 +16,16 @@ export const Header = () => {
 
   return (
     <header className="fixed top-0 w-full bg-background/80 backdrop-blur-md border-b border-border z-50">
-      <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
-        <a href="#home" className="flex items-center gap-2 group">
-          <div className="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center text-white font-bold text-lg group-hover:scale-110 transition-transform">
-            B
+      <nav className="container mx-auto px-04 py-4 flex items-center justify-between">
+        <a href="#home" className="flex items-center gap-0 group">
+          <div className="w-10 h-10 p-0 m-0 flex items-center justify-center group-hover:scale-110 transition-transform">
+            <img 
+              src="images/logo.png" 
+              alt="Logo" 
+              className="h-7 w-7 object-contain"
+            />
           </div>
-          <span className="text-xl font-bold text-foreground">Brunda</span>
+          <span className="text-xl font-bold text-foreground -ml-2">runda</span>
         </a>
 
         {/* Desktop Navigation */}

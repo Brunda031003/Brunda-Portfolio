@@ -8,8 +8,20 @@ const projects = [
     title: "Phoenix - Event Production Website",
     description: "Full-stack promotional website for event production services. Built with React, NodeJS, Tailwind CSS, and Framer Motion.",
     technologies: ["React", "Node.js", "Tailwind CSS", "Framer Motion", "Netlify"],
-    link: "https://phoenix-event-production.netlify.app/",
+    link: "https://phoenix-event-productions-website.netlify.app/",
     highlight: true,
+  }, 
+  {
+    title: "First Echo - Event Management",
+    description: "Event management website featuring interactive video background, service highlights, and team profiles.",
+    technologies: ["HTML", "CSS", "JavaScript", "WebM", "WebP"],
+    link: "https://ngj14.github.io/FirstEcho/#section_1",
+  },
+  {
+    title: "Bethesta Charity Trust",
+    description: "Built a responsive React & Tailwind CSS website for a nonprofit, showcasing their initiatives, donation options, and community programs with an engaging and accessible design.",
+    technologies: ["React", "Typescript", "Tailwind"],
+    link: "https://bethesda-charitable-trust.netlify.app/",
   },
   {
     title: "SheCodes Hackathon Registration",
@@ -17,12 +29,7 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     link: "https://shecodes-hackathon.netlify.app/",
   },
-  {
-    title: "First Echo - Event Management",
-    description: "Event management website featuring interactive video background, service highlights, and team profiles.",
-    technologies: ["HTML", "CSS", "JavaScript", "WebM", "WebP"],
-    link: "https://first-echo-events.netlify.app/",
-  },
+  
   {
     title: "Smart Resume Screening System",
     description: "AI-powered system for automated resume analysis and candidate ranking using NLP and Machine Learning.",
@@ -173,9 +180,6 @@ export default function Index() {
         <div className="container mx-auto max-w-6xl">
           <div className="space-y-4 mb-16">
             <h2 className="text-4xl md:text-5xl font-bold">Education</h2>
-            <p className="text-lg text-foreground/60 max-w-2xl">
-              Academic background and achievements
-            </p>
           </div>
 
           <div className="space-y-6">
@@ -420,7 +424,7 @@ export default function Index() {
               <h3 className="text-xl font-bold mb-6">Certifications</h3>
               <div className="space-y-4">
                 <a
-                  href="https://oracle.com"
+                  href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=63162C30B08B97489C929D9C8FB53FD0884AE91F01ECC9C18BB66DC60ADB0754"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-3 p-4 bg-background/50 rounded-lg hover:bg-primary/5 transition-colors border border-border hover:border-primary/30"
@@ -429,7 +433,7 @@ export default function Index() {
                   <span className="text-foreground/80 hover:text-primary transition-colors">Oracle Cloud Infrastructure AI Foundations Associate</span>
                 </a>
                 <a
-                  href="https://oracle.com"
+                  href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=FD569F68FD2C6D81249D92DDDEA508BCF3F100CBF724241847326C43810F5914"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-3 p-4 bg-background/50 rounded-lg hover:bg-primary/5 transition-colors border border-border hover:border-primary/30"
@@ -438,7 +442,7 @@ export default function Index() {
                   <span className="text-foreground/80 hover:text-primary transition-colors">Oracle Cloud Infrastructure Foundation</span>
                 </a>
                 <a
-                  href="https://oracle.com"
+                  href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=F417A7C5B5006016EFCAADB86BC1A2F401A718AD1D204F494E989994A7D6CBA6"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-3 p-4 bg-background/50 rounded-lg hover:bg-primary/5 transition-colors border border-border hover:border-primary/30"
@@ -453,7 +457,7 @@ export default function Index() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 md:py-32 px-4 bg-muted/30">
+      <section id="contact" className="py-20 md:py-32 px-4 bg-muted/30 align-middle">
         <div className="container mx-auto max-w-4xl">
           <div className="space-y-4 mb-16">
             <h2 className="text-4xl md:text-5xl font-bold">Get In Touch</h2>
@@ -462,173 +466,86 @@ export default function Index() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12">
-            {/* Contact Information */}
-            <div className="space-y-8">
-              <div className="space-y-6">
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-primary/10 rounded-lg flex-shrink-0">
-                    <Mail className="text-primary" size={24} />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-1">Email</h3>
-                    <a
-                      href="mailto:brundaaishu@gmail.com"
-                      className="text-primary hover:text-secondary transition-colors"
-                    >
-                      brundaaishu@gmail.com
-                    </a>
-                  </div>
+          <div className="space-y-8 max-w-4xl mx-auto">
+            <div className="space-y-6">
+              <div className="flex items-start gap-4">
+                <div className="p-3 bg-primary/10 rounded-lg flex-shrink-0">
+                  <Mail className="text-primary" size={24} />
                 </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-secondary/10 rounded-lg flex-shrink-0">
-                    <Phone className="text-secondary" size={24} />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-1">Phone</h3>
-                    <a
-                      href="tel:+918792651897"
-                      className="text-foreground/70 hover:text-primary transition-colors"
-                    >
-                      +91 8792651897
-                    </a>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-4">
-                  <div className="p-3 bg-tertiary/10 rounded-lg flex-shrink-0">
-                    <MapPin className="text-tertiary" size={24} />
-                  </div>
-                  <div>
-                    <h3 className="font-semibold text-lg mb-1">Location</h3>
-                    <p className="text-foreground/70">Bengaluru, India</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-gradient-to-r from-primary/10 to-secondary/10 border border-primary/30 rounded-2xl p-6 space-y-4">
-                <h3 className="font-semibold text-lg">Connect On Social</h3>
-                <div className="flex gap-4">
-                  <a
-                    href="https://github.com/Brunda031003"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-3 bg-background hover:bg-primary/10 rounded-lg transition-colors"
-                    aria-label="GitHub"
-                  >
-                    <Github className="text-primary" size={24} />
-                  </a>
-                  <a
-                    href="https://linkedin.com/in/brunda-n"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-3 bg-background hover:bg-primary/10 rounded-lg transition-colors"
-                    aria-label="LinkedIn"
-                  >
-                    <Linkedin className="text-primary" size={24} />
-                  </a>
+                <div>
+                  <h3 className="font-semibold text-lg mb-1">Email</h3>
                   <a
                     href="mailto:brundaaishu@gmail.com"
-                    className="p-3 bg-background hover:bg-primary/10 rounded-lg transition-colors"
-                    aria-label="Email"
+                    className="text-primary hover:text-secondary transition-colors"
                   >
-                    <Mail className="text-primary" size={24} />
+                    brundaaishu@gmail.com
                   </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="p-3 bg-secondary/10 rounded-lg flex-shrink-0">
+                  <Phone className="text-secondary" size={24} />
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg mb-1">Phone</h3>
+                  <a
+                    href="tel:+918792651897"
+                    className="text-foreground/70 hover:text-primary transition-colors"
+                  >
+                    +91 8792651897
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-4">
+                <div className="p-3 bg-tertiary/10 rounded-lg flex-shrink-0">
+                  <MapPin className="text-tertiary" size={24} />
+                </div>
+                <div>
+                  <h3 className="font-semibold text-lg mb-1">Location</h3>
+                  <p className="text-foreground/70">Bengaluru, India</p>
                 </div>
               </div>
             </div>
 
-            {/* Contact Form */}
-            <div className="bg-card border border-border rounded-2xl p-8">
-              <form onSubmit={handleSubmit} className="space-y-6">
-                <div>
-                  <label htmlFor="name" className="block text-sm font-semibold mb-2">
-                    Full Name
-                  </label>
-                  <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    required
-                    className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors"
-                    placeholder="Your name"
-                  />
-                </div>
-
-                <div>
-                  <label htmlFor="email" className="block text-sm font-semibold mb-2">
-                    Email Address
-                  </label>
-                  <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    required
-                    className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors"
-                    placeholder="your.email@example.com"
-                  />
-                </div>
-
-                <div>
-                  <label htmlFor="message" className="block text-sm font-semibold mb-2">
-                    Message
-                  </label>
-                  <textarea
-                    id="message"
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    required
-                    rows={5}
-                    className="w-full px-4 py-3 bg-input border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary transition-colors resize-none"
-                    placeholder="Tell me about your project..."
-                  ></textarea>
-                </div>
-
-                <button
-                  type="submit"
-                  className="w-full px-6 py-3 bg-gradient-to-r from-primary to-secondary text-primary-foreground rounded-lg hover:shadow-lg hover:shadow-primary/50 transition-all font-semibold"
+            <div className="bg-gradient-to-r from-primary/10 to-secondary/10 border border-primary/30 rounded-2xl p-6 space-y-4">
+              <h3 className="font-semibold text-lg">Connect On Social</h3>
+              <div className="flex gap-4">
+                <a
+                  href="https://github.com/Brunda031003"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-3 bg-background hover:bg-primary/10 rounded-lg transition-colors"
+                  aria-label="GitHub"
                 >
-                  Send Message
-                </button>
-              </form>
+                  <Github className="text-primary" size={24} />
+                </a>
+                <a
+                  href="https://linkedin.com/in/brunda-n"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-3 bg-background hover:bg-primary/10 rounded-lg transition-colors"
+                  aria-label="LinkedIn"
+                >
+                  <Linkedin className="text-primary" size={24} />
+                </a>
+                <a
+                  href="mailto:brundaaishu@gmail.com"
+                  className="p-3 bg-background hover:bg-primary/10 rounded-lg transition-colors"
+                  aria-label="Email"
+                >
+                  <Mail className="text-primary" size={24} />
+                </a>
+              </div>
             </div>
           </div>
+
         </div>
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 md:py-32 px-4 bg-gradient-to-r from-primary via-secondary to-tertiary">
-        <div className="container mx-auto max-w-4xl text-center space-y-8">
-          <h2 className="text-4xl md:text-5xl font-bold text-white">
-            Let's Create Something Amazing Together
-          </h2>
-          <p className="text-xl text-white/90 max-w-2xl mx-auto">
-            I'm passionate about building web applications that make a difference. Let's discuss your project!
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8">
-            <a
-              href="mailto:brundaaishu@gmail.com"
-              className="px-8 py-4 bg-white text-primary rounded-lg hover:bg-primary-foreground transition-colors font-semibold text-center"
-            >
-              Send me an email
-            </a>
-            <a
-              href="https://linkedin.com/in/brunda-n"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-4 border-2 border-white text-white rounded-lg hover:bg-white/10 transition-colors font-semibold text-center"
-            >
-              Connect on LinkedIn
-            </a>
-          </div>
-        </div>
-      </section>
+      
 
       <Footer />
     </div>

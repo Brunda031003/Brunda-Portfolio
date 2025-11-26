@@ -7,37 +7,34 @@ const projectList = [
     title: "Phoenix - Event Production Website",
     description: "Full-stack promotional website for event production company. Features include service showcase, equipment gallery, and contact integration.",
     technologies: ["React", "Node.js", "Tailwind CSS", "Framer Motion", "Netlify"],
-    year: "2024",
-    link: "https://phoenix-event-production.netlify.app/",
-  },
-  {
-    title: "SheCodes Hackathon Registration",
-    description: "International hackathon registration platform that reached 2000+ viewers. Built with responsive design and smooth navigation.",
-    technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-    year: "2024",
-    link: "https://shecodes-hackathon.netlify.app/",
+    link: "https://phoenix-event-productions-website.netlify.app/",
   },
   {
     title: "First Echo - Event Management",
     description: "Event management website with interactive video background, service highlights, image gallery, and team profiles.",
     technologies: ["HTML", "CSS", "JavaScript", "WebM", "WebP"],
-    year: "2023",
     link: "https://ngj14.github.io/FirstEcho/#section_1",
   },
+  {
+    title: "Bethesta Charity Trust",
+    description: "Built a responsive React & Tailwind CSS website for a nonprofit, showcasing their initiatives, donation options, and community programs with an engaging and accessible design.",
+    technologies: ["React", "Typescript", "Tailwind"],
+    link: "https://bethesda-charitable-trust.netlify.app/",
+  },
+
+  {
+    title: "SheCodes Hackathon Registration",
+    description: "International hackathon registration platform that reached 2000+ viewers. Built with responsive design and smooth navigation.",
+    technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+    link: "https://github.com/Brunda031003/Brunda-Portfolio",
+  },
+  
   {
     title: "Smart Resume Screening System",
     description: "AI-powered recruitment tool that automatically extracts candidate information, matches skills with requirements, and ranks applicants.",
     technologies: ["Python", "NLP", "Machine Learning", "Data Processing"],
-    year: "2024",
-    link: "https://github.com/Brunda031003/smart-resume-screening",
-  },
-  {
-    title: "Vision Astra Website",
-    description: "Developed Jobs and About Us sections for company website. Contributed to both frontend and backend development.",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    year: "2025",
-    link: "https://vision-astra.netlify.app/",
-  },
+    link: "https://github.com/Brunda031003/Brunda-Portfolio",
+  }
 ];
 
 export default function Projects() {
@@ -72,9 +69,6 @@ export default function Projects() {
                         {project.description}
                       </p>
                     </div>
-                    <span className="px-4 py-2 bg-primary/10 text-primary rounded-lg text-sm font-semibold whitespace-nowrap">
-                      {project.year}
-                    </span>
                   </div>
 
                   <div className="flex flex-wrap gap-2 pt-4">
@@ -101,17 +95,6 @@ export default function Projects() {
                 </div>
               </div>
             ))}
-          </div>
-
-          <div className="mt-16 text-center">
-            <a
-              href="https://github.com/Brunda031003"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-8 py-3 bg-tertiary text-tertiary-foreground rounded-lg hover:bg-tertiary/90 transition-colors font-semibold"
-            >
-              View All on GitHub
-            </a>
           </div>
         </div>
       </section>
